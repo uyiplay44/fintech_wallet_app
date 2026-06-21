@@ -12,8 +12,10 @@ class OnboardScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        bottomOpacity: 0.0,
+        backgroundColor: Colors.white,
         centerTitle: true,
-        // backgroundColor: Colors.grey[300],
+        elevation: 0,
         leading: Container(
           margin: EdgeInsets.all(8),
           decoration: BoxDecoration(
@@ -44,7 +46,7 @@ class OnboardScreen extends StatelessWidget {
           style: fontStyleSmall.copyWith(fontSize: 18, color: textColor),
         ),
       ),
-      // backgroundColor: Colors.grey[300],
+      backgroundColor: Colors.white,
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(8.0),
